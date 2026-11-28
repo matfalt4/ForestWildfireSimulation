@@ -18,3 +18,6 @@ def generate_forest(rows,cols,tree_density,water_density):
     )
 
     return forest
+
+#***************Forest_V2_FOR_EXCERCISE_PURPOSES***************
+
