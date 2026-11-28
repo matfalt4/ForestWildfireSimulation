@@ -17,6 +17,13 @@ WATER_DENSITY = 0.2
 # SOIL_DENSITY = 0.1
                             
 screen = pygame.display.set_mode((WIDTH,HEIGHT))
-pygame.display.set_caption("Forest Wildfire Simulation")                                                                                
+pygame.display.set_caption("Forest Wildfire Simulation")
+
+terrain = generate_forest(
+    ROWS,
+    COLS,
+    TREE_DENSITY,
+    WATER_DENSITY
+    )
 
 pygame.quit()
