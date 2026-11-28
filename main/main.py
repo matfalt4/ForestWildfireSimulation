@@ -6,4 +6,10 @@ from simulation.simulation import generate_forest
 
 pygame.init()
 
+CELL_SIZE = 10
+ROWS = 100
+COLS = 130
+WIDTH = COLS*CELL_SIZE
+HEIGHT = ROWS*CELL_SIZE
+
 pygame.quit()
