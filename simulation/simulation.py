@@ -7,3 +7,14 @@ BURNING = 2
 BURNT = 3
 WATER = 4
 
+def generate_forest(rows,cols,tree_density,water_density):
+
+    forest = np.random.choice(
+        [SOIL,TREE,WATER],
+        size=(rows,cols),
+        p=[1-tree_density-water_density,
+           tree_density,
+           water_density]
+    )
+
+    return forest
