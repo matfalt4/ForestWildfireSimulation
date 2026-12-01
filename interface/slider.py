@@ -16,3 +16,13 @@ class Slider:
         self.dragging = False 
 
         self.label = label 
+
+ def draw(self,screen,font):
+
+        pygame.draw.line(
+            screen,
+            (150,150,150),
+            (self.x, self.y),
+            (self.x + self.width, self.y),
+            5
+        )
