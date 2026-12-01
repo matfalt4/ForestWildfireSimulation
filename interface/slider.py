@@ -37,3 +37,9 @@ class Slider:
             (handle_x, self.y),
             10
         )
+
+        text = font.render(
+            f"{self.label}: {self.value:.2f}", # .2f approximates a number with precission to 2 places after comma
+            True,
+            (255,255,255)
+        )
