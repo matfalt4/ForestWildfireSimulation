@@ -57,3 +57,7 @@ class Slider:
             ratio = 0
 
         self.value = self.min_value + ratio*(self.max_value-self.min_value)
+
+  def handle_event(self,event):
+      if event.type == pygame.MOUSEBUTTONDOWN:
+            if event.button == 1:
