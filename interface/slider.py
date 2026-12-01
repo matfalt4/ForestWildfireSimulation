@@ -17,7 +17,7 @@ class Slider:
 
         self.label = label 
 
- def draw(self,screen,font):
+   def draw(self,screen,font):
 
         pygame.draw.line(
             screen,
