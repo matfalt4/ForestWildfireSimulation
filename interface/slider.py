@@ -61,3 +61,11 @@ class Slider:
   def handle_event(self,event):
       if event.type == pygame.MOUSEBUTTONDOWN:
             if event.button == 1:
+
+              mouse_x,mouse_y = event.pos
+
+              if (self.x <= mouse_x <= self.x + self.width
+                        and abs(mouse_y - self.y) <= 10):
+
+                    self.dragging = True
+                    self.update_value(mouse_x)
