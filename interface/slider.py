@@ -31,4 +31,9 @@ class Slider:
 
         handle_x = int(self.x + ratio*self.width)
 
-        
+        pygame.draw.circle(
+            screen,
+            (50,200,50),
+            (handle_x, self.y),
+            10
+        )
