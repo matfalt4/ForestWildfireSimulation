@@ -43,3 +43,8 @@ class Slider:
             True,
             (255,255,255)
         )
+
+        screen.blit(text, (self.x, self.y - 35))
+
+
+
