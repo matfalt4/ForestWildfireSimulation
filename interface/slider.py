@@ -47,4 +47,13 @@ class Slider:
         screen.blit(text, (self.x, self.y - 35))
 
 
+  def update_value(self, mouse_x):
+        ratio = (mouse_x - self.x) / self.width
 
+        if ratio > 1:
+            ratio = 1
+
+        if ratio < 0:
+            ratio = 0
+
+        self.value = self.min_value + ratio*(self.max_value-self.min_value)
