@@ -1,9 +1,9 @@
-import pygame
+import pygame 
 
 
 class Slider:
 
-  def __init__(self,x,y,width,min_value,max_value,value,label):
+    def __init__(self,x,y,width,min_value,max_value,value,label):
 
         self.x = x
         self.y = y
@@ -17,7 +17,8 @@ class Slider:
 
         self.label = label 
 
-   def draw(self,screen,font):
+
+    def draw(self,screen,font):
 
         pygame.draw.line(
             screen,
@@ -47,7 +48,8 @@ class Slider:
         screen.blit(text, (self.x, self.y - 35))
 
 
-  def update_value(self, mouse_x):
+    def update_value(self, mouse_x):
+
         ratio = (mouse_x - self.x) / self.width
 
         if ratio > 1:
@@ -57,20 +59,22 @@ class Slider:
             ratio = 0
 
         self.value = self.min_value + ratio*(self.max_value-self.min_value)
+        
 
-  def handle_event(self,event):
-      if event.type == pygame.MOUSEBUTTONDOWN:
+    def handle_event(self,event):
+
+        if event.type == pygame.MOUSEBUTTONDOWN:
             if event.button == 1:
 
-              mouse_x,mouse_y = event.pos
+                mouse_x,mouse_y = event.pos
 
-              if (self.x <= mouse_x <= self.x + self.width
+                if (self.x <= mouse_x <= self.x + self.width
                         and abs(mouse_y - self.y) <= 10):
 
                     self.dragging = True
                     self.update_value(mouse_x)
 
-      if event.type == pygame.MOUSEBUTTONUP:
+        if event.type == pygame.MOUSEBUTTONUP:
             if event.button == 1:
                 self.dragging = False 
 
@@ -78,3 +82,4 @@ class Slider:
             if self.dragging:
                 self.update_value(event.pos[0])
 
+                    
