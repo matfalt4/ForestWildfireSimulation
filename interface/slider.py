@@ -26,3 +26,9 @@ class Slider:
             (self.x + self.width, self.y),
             5
         )
+
+        ratio = (self.value - self.min_value) / (self.max_value - self.min_value)
+
+        handle_x = int(self.x + ratio*self.width)
+
+        
