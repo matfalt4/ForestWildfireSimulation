@@ -69,3 +69,12 @@ class Slider:
 
                     self.dragging = True
                     self.update_value(mouse_x)
+
+      if event.type == pygame.MOUSEBUTTONUP:
+            if event.button == 1:
+                self.dragging = False 
+
+        if event.type == pygame.MOUSEMOTION:
+            if self.dragging:
+                self.update_value(event.pos[0])
+
