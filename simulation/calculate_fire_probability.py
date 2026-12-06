@@ -26,4 +26,5 @@ def calculate_fire_probability(
 
                     no_ignition *= 1-probability
 
-        return 1 - no_ignition
+    return 1 - no_ignition
+
