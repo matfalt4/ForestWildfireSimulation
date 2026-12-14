@@ -19,3 +19,18 @@ def generate_forest(rows,cols,tree_density,water_density):
     )
 
     return forest
+
+
+def generate_forest_v_2(board,tree_density,water_density):
+
+    rows,cols = board.shape
+
+    forest = np.random.choice(
+        [SOIL,TREE,WATER],
+        size=(rows,cols),
+        p=[1-tree_density-water_density,
+            tree_density,
+            water_density]
+    )
+
+    return forest
